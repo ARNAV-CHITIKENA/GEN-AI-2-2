@@ -1,0 +1,10 @@
+﻿Prompt,Temperature,Rank,Token ID,Candidate Token,Raw Logit,Scaled Logit,Probability (%)
+what is AI,2.0,1,1701,"'?""'",-67.4523,-33.7262,0.74
+what is AI,2.0,2,30,'?',-67.6992,-33.8496,0.65
+what is AI,2.0,3,290,' and',-68.4928,-34.2464,0.44
+what is AI,2.0,4,11,"','",-68.8602,-34.4301,0.36
+what is AI,2.0,5,1804,' doing',-69.2816,-34.6408,0.3
+Students can improve their programming skills by,1.0,1,4673,' learning',-135.179,-135.179,5.64
+Students can improve their programming skills by,1.0,2,1762,' working',-135.5826,-135.5826,3.77
+Students can improve their programming skills by,1.0,3,1262,' using',-135.6035,-135.6035,3.69
+Students can improve their programming skills by,1.0,4,2263,' taking',-135.6823,-135.6823,3.41
